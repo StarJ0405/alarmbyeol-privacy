@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>알람별 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f4f6fb; --text: #151c2c; --soft: #55607a; --line: #d3d9e6; --link: #27407a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e1420; --text: #eef1f8; --soft: #a4b0c8; --line: #2e3a54; --link: #ffd166; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; line-height: 1.3; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; line-height: 1.4; margin: 2.5rem 0 .5rem; }
+  p, ul { margin: .5rem 0; }
+  ul { padding-left: 1.3rem; }
+  li { margin: .35rem 0; }
+  .soft { color: var(--soft); }
+  a { color: var(--link); }
+  dl { margin: .5rem 0; border-top: 1px solid var(--line); }
+  dl div { padding: .75rem 0; border-bottom: 1px solid var(--line); }
+  dt { font-weight: 700; }
+  dd { margin: .15rem 0 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>알람별 개인정보처리방침</h1>
+<p class="soft">시행일: 2026년 12월 23일</p>
+<p>이 문서는 안드로이드 앱 알람별(com.alarmbyeol.app, 이하 앱)이 이용자의 정보를 어떻게 다루는지 설명합니다. 앱은 StarJ0405(이하 개발자)이 만들고 운영합니다.</p>
+<ul>
+  <li>회원가입이 없고, 개발자는 이용자의 정보를 자신의 서버로 모으지 않습니다.</li>
+  <li>알람, 녹음, 사진은 이용자의 휴대폰 안에만 저장합니다.</li>
+  <li>날씨를 받을 때 기상청 서버에, 광고를 보여 줄 때 Google에 아래에 적은 정보가 전달됩니다.</li>
+</ul>
+
+<h2>1. 휴대폰 안에 저장하는 정보</h2>
+<p>아래 정보는 앱 전용 공간에 저장하며 개발자에게 보내지 않습니다.</p>
+<dl>
+  <div><dt>알람과 설정</dt><dd>알람 시각과 날짜, 알람 이름, 태그, 색상, 소리와 진동 등의 설정, 홈 화면 광고를 닫은 시각. 알람을 울리고 앱을 설정대로 보여 주는 데 씁니다.</dd></div>
+  <div><dt>알람 기록</dt><dd>최근 100개의 울린 시각, 알람 이름, 알림음, 미니게임, 끄거나 미룬 결과. 기록 화면에 보여 주는 데 씁니다.</dd></div>
+  <div><dt>녹음과 소리</dt><dd>직접 녹음한 목소리, 추가한 소리 파일의 사본, 글자 읽어 주기로 만든 소리. 알람음으로만 씁니다.</dd></div>
+  <div><dt>배경 사진</dt><dd>알람 배경으로 고른 사진의 사본. 알람 화면을 꾸미는 데만 씁니다.</dd></div>
+  <div><dt>날씨 위치</dt><dd>직접 고른 지역, 또는 현재 위치를 켠 경우 마지막으로 확인한 대략적인 위치(약 1km 단위)와 확인한 시각. 날씨를 알려 주는 데만 씁니다.</dd></div>
+</dl>
+
+<h2>2. 휴대폰 밖으로 전달되는 정보</h2>
+<dl>
+  <div>
+    <dt>기상청 단기예보(공공데이터포털)</dt>
+    <dd>날씨 읽어 주기를 켠 알람이 울리거나 설정에서 날씨를 들어 볼 때, 고른 지역이나 현재 위치가 속한 약 5km 크기의 예보 격자 번호를 보냅니다. 인터넷 연결에 필요한 IP 주소도 함께 전달됩니다. 알람 이름이나 내용은 보내지 않습니다.</dd>
+  </div>
+  <div>
+    <dt>Google AdMob</dt>
+    <dd>광고를 보여 주기 위해 앱에 든 Google 광고 SDK가 광고 ID 등 기기 식별자, IP 주소(이를 통한 대략적인 위치 추정 포함), 광고를 보거나 누른 기록, 기기와 앱의 성능 정보를 수집합니다. 광고 제공, 맞춤 광고, 분석, 부정 이용 방지에 쓰입니다. 알람 내용, 녹음, 배경 사진, 날씨 위치는 광고에 넘기지 않습니다. 이 정보는 한국 밖에 있는 Google 서버에서 처리될 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너 앱의 정보를 사용하는 방법</a>에 있습니다.</dd>
+  </div>
+  <div>
+    <dt>휴대폰의 음성 엔진</dt>
+    <dd>글자나 날씨, 알람 이름을 읽어 줄 때 그 문장을 휴대폰에 설치된 음성 엔진(TTS)에 전달합니다. 앱은 인터넷 연결이 필요 없는 음성만 사용합니다. 음성 엔진의 처리 방식은 그 엔진 제공사의 방침을 따릅니다.</dd>
+  </div>
+</dl>
+<p>이 밖에는 이용자의 정보를 누구에게도 제공하거나 팔지 않습니다. 앱이 기상청과 주고받는 내용은 암호화된 연결(HTTPS)로 전송합니다.</p>
+
+<h2>3. 사용하는 권한</h2>
+<ul>
+  <li><strong>알림, 전체 화면 알림, 정확한 알람 (필수):</strong> 정해진 시각에 알람을 울리고 알람 화면을 보여 줍니다.</li>
+  <li><strong>마이크 (선택):</strong> 이용자가 녹음 시작을 누른 동안에만 목소리를 녹음합니다.</li>
+  <li><strong>대략적인 위치 (선택):</strong> 날씨 위치로 현재 위치를 골랐을 때, 앱을 열어 둔 동안에만 확인합니다. 지역을 직접 고르면 필요 없습니다.</li>
+  <li><strong>다른 앱 위에 표시 (선택):</strong> 다른 앱을 쓰는 중에도 알람 화면을 바로 엽니다. 다른 앱의 화면 내용은 읽지 않습니다.</li>
+  <li><strong>인터넷, 네트워크 상태, 광고 ID:</strong> 날씨와 광고를 받는 데 씁니다.</li>
+  <li><strong>진동, 부팅 시 실행, 화면 꺼짐 방지, 포그라운드 서비스:</strong> 진동으로 알리고, 휴대폰을 다시 켜도 알람을 유지하고, 울리는 동안 멈추지 않게 합니다.</li>
+</ul>
+<p>선택 권한은 허용하지 않아도 알람을 쓸 수 있습니다. 허용한 권한은 휴대폰 설정의 앱 정보에서 언제든 끌 수 있습니다.</p>
+
+<h2>4. 보관 기간과 삭제</h2>
+<ul>
+  <li>휴대폰 안의 정보는 이용자가 지울 때까지 보관합니다. 알람과 소리는 앱에서 하나씩, 알람 기록은 한꺼번에 지울 수 있습니다.</li>
+  <li>저장하지 않은 녹음은 녹음 창을 닫을 때, 어느 알람도 쓰지 않는 배경 사진은 앱을 다시 켤 때 지워집니다.</li>
+  <li>앱을 삭제하면 앱이 휴대폰에 저장한 정보가 모두 지워집니다.</li>
+  <li>개발자는 이용자의 정보를 서버에 보관하지 않으므로 따로 지울 정보가 없습니다.</li>
+  <li>기상청과 Google에 전달된 정보의 보관과 삭제는 각 기관과 회사의 방침을 따릅니다.</li>
+</ul>
+
+<h2>5. 이용자가 할 수 있는 일</h2>
+<ul>
+  <li><strong>맞춤 광고 줄이기:</strong> 휴대폰 설정의 Google 광고 메뉴에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+  <li><strong>위치 보내지 않기:</strong> 지역을 직접 고르거나 날씨 읽어 주기를 끄면 됩니다.</li>
+  <li><strong>열람, 정정, 삭제 요청과 질문:</strong> 아래 문의처로 연락해 주세요.</li>
+</ul>
+
+<h2>6. 어린이의 개인정보</h2>
+<p>앱은 만 14세 미만 어린이를 대상으로 만들지 않았으며, 어린이의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>7. 방침의 변경</h2>
+<p>내용이 바뀌면 이 페이지에 새 방침과 시행일을 올리고, 중요한 변경은 앱 업데이트에서도 알립니다.</p>
+
+<h2>8. 문의처</h2>
+<p>개인정보 문의 담당: StarJ0405<br>이메일: <a href="mailto:starj980405@gmail.com">starj980405@gmail.com</a></p>
+</main>
+</body>
+</html>
